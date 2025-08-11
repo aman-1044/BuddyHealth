@@ -1,0 +1,29 @@
+# Python virtual environment
+venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff:
+*.sqlite3
+db.sqlite3
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+
+# Env files
+.env
+
+# React / Node stuff
+node_modules/
+build/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store

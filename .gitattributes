@@ -1,0 +1,27 @@
+# Set all text files to use LF line endings in repo and working directory
+* text=auto eol=lf
+
+# Explicitly declare binary files to avoid any conversion
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar.gz binary
+*.exe binary
+
+# Scripts should be normalized as text
+*.sh text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# JSON, YAML, CSS, JS, HTML etc
+*.json text eol=lf
+*.yml text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.html text eol=lf
+*.md text eol=lf
