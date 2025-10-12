@@ -1,13 +1,4 @@
-Perfect 🚀 Thanks for clarifying — so your **BuddyHealth** repo is a **full-stack healthcare chatbot project** with:
 
-* **Backend** → Django (serving APIs, handling chatbot logic, integrating Google’s Flan-T5 base model for NLP)
-* **Frontend** → React (UI for chatting with the bot)
-
-Here’s a clean `README.md` draft tailored for your repo:
-
----
-
-```markdown
 # BuddyHealth 🩺🤖
 
 BuddyHealth is a **full-stack healthcare chatbot** built with **Django (backend)** and **React (frontend)**, powered by **Google’s Flan-T5 Base Model** for natural language understanding.  
